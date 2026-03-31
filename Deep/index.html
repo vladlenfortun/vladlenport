@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Креативное портфолио | Дизайн · Фото · Видео</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ШАПКА -->
+<header class="navbar">
+    <div class="container nav-inner">
+        <div class="logo">✨ AESTHETE</div>
+        <nav class="nav-links">
+            <a href="#designGallery" class="anchor-link">Дизайн</a>
+            <a href="#photoGallery" class="anchor-link">Фото</a>
+            <a href="#videoGallery" class="anchor-link">Видео</a>
+        </nav>
+        <div class="contacts-header">
+            <a href="tel:+79001234567"><i class="fas fa-phone-alt"></i> +7 (900) 123-45-67</a>
+            <a href="https://t.me/yourcreativetelegram" target="_blank"><i class="fab fa-telegram"></i> Telegram</a>
+        </div>
+    </div>
+</header>
+
+<main>
+    <!-- Блок: фото + цитаты -->
+    <div class="container hero">
+        <div class="hero-image">
+            <img src="https://images.pexels.com/photos/3184418/pexels-photo-3184418.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Фотография автора">
+        </div>
+        <div class="quotes-block">
+            <div class="quote-card">
+                <h3>🎨 Дизайн-услуги</h3>
+                <p>«От эскизов до финала — каждая деталь дышит стилем»</p>
+            </div>
+            <div class="quote-card">
+                <h3>📸 Фотосъёмка</h3>
+                <p>«Мгновение, эмоция, снимок — сохраняю живую историю»</p>
+            </div>
+            <div class="quote-card">
+                <h3>🎬 Видеопродакшн</h3>
+                <p>«История в кадре: от идеи до монтажа»</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Три блока услуг (якорные) -->
+    <div class="container services">
+        <div class="services-grid">
+            <div class="service-card" data-gallery="designGallery">
+                <img class="card-img" src="https://images.pexels.com/photos/326503/pexels-photo-326503.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Дизайн">
+                <div class="card-text">
+                    <h4>🎯 Дизайн</h4>
+                    <ul>
+                        <li>Превью полиграфии</li>
+                        <li>Карточки товаров</li>
+                        <li>Обложки для видео</li>
+                        <li>Рекламный дизайн</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="service-card" data-gallery="photoGallery">
+                <img class="card-img" src="https://images.pexels.com/photos/1457075/pexels-photo-1457075.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Фотосъёмка">
+                <div class="card-text">
+                    <h4>📷 Фотосъёмка</h4>
+                    <ul>
+                        <li>Обработка Photoshop</li>
+                        <li>Съёмка мероприятий</li>
+                        <li>Портретная съёмка</li>
+                        <li>Ретушь</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="service-card" data-gallery="videoGallery">
+                <img class="card-img" src="https://images.pexels.com/photos/66134/pexels-photo-66134.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Видео">
+                <div class="card-text">
+                    <h4>🎥 Видео</h4>
+                    <ul>
+                        <li>Съёмка мероприятий</li>
+                        <li>Цветокоррекция</li>
+                        <li>Профессиональный монтаж</li>
+                        <li>Motion дизайн</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ГАЛЕРЕИ в стиле коллаж -->
+    <div class="container gallery-section">
+        <div id="designGallery" class="gallery-category">
+            <h2 class="gallery-title">🎨 Дизайн · портфолио</h2>
+            <div class="gallery-grid" id="galleryDesign"></div>
+        </div>
+
+        <div id="photoGallery" class="gallery-category">
+            <h2 class="gallery-title">📸 Фото · живые кадры</h2>
+            <div class="gallery-grid" id="galleryPhoto"></div>
+        </div>
+
+        <div id="videoGallery" class="gallery-category">
+            <h2 class="gallery-title">🎬 Видео · история в кадре</h2>
+            <div class="gallery-grid" id="galleryVideo"></div>
+        </div>
+    </div>
+
+    <!-- КОНТАКТЫ -->
+    <div class="container">
+        <div class="footer-contacts">
+            <div class="contact-info">
+                <a href="tel:+79001234567" class="contact-item"><i class="fas fa-phone-alt"></i> +7 (900) 123-45-67</a>
+                <a href="https://t.me/yourcreativetelegram" target="_blank" class="contact-item"><i class="fab fa-telegram"></i> @aesthete_studio</a>
+                <div class="contact-item"><i class="fas fa-map-marker-alt"></i> Липецк, Россия</div>
+            </div>
+            <div class="city">✨ Работаю по всему миру / Липецк</div>
+        </div>
+    </div>
+</main>
+
+<!-- Кнопка наверх (повышена) -->
+<button class="scroll-top" id="scrollTopBtn" aria-label="Наверх">
+    <i class="fas fa-arrow-up"></i>
+</button>
+
+<!-- Пасхалка: смайлик -->
+<div class="easter-egg" id="emojiEgg">😎</div>
+
+<!-- Модальное окно -->
+<div id="imageModal" class="modal">
+    <span class="close-modal">&times;</span>
+    <img id="modalImg" src="" alt="просмотр">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
